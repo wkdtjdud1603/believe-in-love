@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jang Seoyeong · Bucket List #21 · Believe in Love</title>
+<meta name="description" content="Jang Seoyeong (장서영), culture designer & musician from Seoul. Bucket List #21: meet Coldplay and run a 'Believe in Love' campaign together. Now in London.">
+<meta property="og:title" content="Jang Seoyeong · Bucket List #21 · Believe in Love">
+<meta property="og:description" content="Who I am, and how one line on a concert screen brought me from Seoul to London.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --night:#0d1020; --night2:#151a33; --ink:#f4efe6; --muted:#b9b4c9; --yellow:#f6c945;
+  --cream:#fbf7ef; --cream-ink:#2a2433; --line:rgba(255,255,255,.12);
+  --rainbow:linear-gradient(90deg,#ff5f6d,#ffc371,#f6e05e,#68d391,#63b3ed,#9f7aea);
+  --serif:'Fraunces',Georgia,serif; --sans:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo',sans-serif; --hand:'Caveat',cursive;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--night);color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;word-break:keep-all}
+img{max-width:100%;display:block}
+a{color:inherit}
+html[data-lang=en] .ko{display:none!important}
+html[data-lang=ko] .en{display:none!important}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.rainbow-line{height:3px;background:var(--rainbow);border-radius:3px}
+
+/* nav */
+nav.top{position:sticky;top:0;z-index:50;background:rgba(13,16,32,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;align-items:center;gap:20px;height:58px}
+nav.top .brand{font-family:var(--serif);font-weight:600;font-size:18px;text-decoration:none;white-space:nowrap}
+nav.top .brand b{color:var(--yellow);font-weight:600}
+nav.top .links{display:flex;gap:18px;margin-left:auto;font-size:14px}
+nav.top .links a{text-decoration:none;color:var(--muted)}
+nav.top .links a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;flex-shrink:0}
+.lang button{background:none;border:0;color:var(--muted);font:600 13px var(--sans);padding:6px 12px;cursor:pointer}
+.lang button.on{background:var(--yellow);color:#1b1630}
+@media (max-width:820px){nav.top .links{display:none} nav.top .lang{margin-left:auto}}
+
+/* hero */
+.hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url(img/hero.jpg) center 30%/cover}
+.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,16,32,.15) 0%,rgba(13,16,32,.35) 45%,rgba(13,16,32,.96) 100%)}
+.hero .wrap{position:relative;padding-bottom:64px;padding-top:120px}
+.chip{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.02em;padding:6px 14px;border-radius:99px;background:rgba(13,16,32,.72);backdrop-filter:blur(6px);color:var(--yellow);border:1px solid rgba(246,201,69,.35)}
+.chip .dot{width:8px;height:8px;border-radius:50%;background:var(--yellow);box-shadow:0 0 0 0 rgba(246,201,69,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(246,201,69,0)}100%{box-shadow:0 0 0 0 rgba(246,201,69,0)}}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(44px,7vw,84px);line-height:1.05;margin:18px 0 14px;letter-spacing:-.01em}
+.hero h1 em{font-style:italic;color:var(--yellow)}
+.hero .lead{max-width:680px;font-size:19px;color:#e9e4f2}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid var(--line);background:rgba(255,255,255,.06)}
+.btn.primary{background:var(--yellow);color:#1b1630;border-color:var(--yellow)}
+.btn:hover{transform:translateY(-1px)}
+
+/* sections */
+section{padding:96px 0}
+.eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--yellow);font-weight:700;margin-bottom:10px}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,4.4vw,48px);line-height:1.15;margin:0 0 22px}
+h3{font-size:21px;margin:0 0 8px;font-weight:700}
+.sub{color:var(--muted);max-width:720px}
+
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-40px;position:relative;z-index:2}
+.fact{background:var(--night2);border:1px solid var(--line);border-radius:18px;padding:22px 20px}
+.fact .n{font-family:var(--serif);font-size:40px;line-height:1;color:var(--yellow)}
+.fact p{margin:10px 0 0;font-size:14.5px;line-height:1.55;color:#dcd7e8}
+@media (max-width:900px){.facts{grid-template-columns:repeat(2,1fr)}}
+
+/* about */
+.about{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:start}
+.about .photo{border-radius:20px;overflow:hidden;aspect-ratio:4/5}
+.about .photo img{width:100%;height:100%;object-fit:cover;object-position:58% 50%}
+.creds{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:10px}
+.creds li{display:flex;gap:12px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.03);font-size:15px;line-height:1.5}
+.creds li span.y{color:var(--yellow);font-weight:700;min-width:62px}
+@media (max-width:860px){.about{grid-template-columns:1fr}.about .photo{aspect-ratio:16/10}}
+
+/* story */
+.story{background:linear-gradient(180deg,var(--night) 0%,#11152b 100%)}
+.story-grid{display:grid;grid-template-columns:7fr 5fr;gap:48px;align-items:center}
+.story p{font-size:18px}
+.story .big{font-family:var(--serif);font-size:26px;line-height:1.4;font-style:italic;color:var(--yellow);margin:26px 0}
+.screen{border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+@media (max-width:860px){.story-grid{grid-template-columns:1fr}}
+
+/* timeline */
+.tl{position:relative;margin-top:40px}
+.tl:before{content:"";position:absolute;left:11px;top:6px;bottom:0;width:2px;background:var(--rainbow);background:linear-gradient(180deg,#ff5f6d,#ffc371,#f6e05e,#68d391,#63b3ed,#9f7aea)}
+.step{position:relative;padding-left:52px;margin-bottom:72px}
+.step:before{content:"";position:absolute;left:3px;top:8px;width:18px;height:18px;border-radius:50%;background:var(--night);border:3px solid var(--yellow)}
+.step.now:before{background:var(--yellow);box-shadow:0 0 0 6px rgba(246,201,69,.2)}
+.when{font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--yellow)}
+.where{color:var(--muted);font-weight:500;letter-spacing:0;text-transform:none}
+.step h3{font-family:var(--serif);font-weight:400;font-size:clamp(24px,3vw,32px);margin:4px 0 10px;line-height:1.25}
+.step p{max-width:760px;color:#e2dded;margin:0 0 6px}
+.src{font-size:13px;color:var(--muted)}
+.src a{color:var(--muted)}
+.gal{display:grid;gap:10px;margin-top:20px}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.gwide{grid-template-columns:2fr 1fr 1fr}
+@media (max-width:760px){.g3,.g4,.gwide{grid-template-columns:repeat(2,1fr)}}
+figure{margin:0;position:relative;border-radius:14px;overflow:hidden;background:#1b2040;cursor:zoom-in}
+figure img{width:100%;height:100%;object-fit:cover}
+figure.tall{aspect-ratio:9/16}
+figure.land{aspect-ratio:16/9}
+figure.sq{aspect-ratio:4/5}
+figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 10px;font-size:12.5px;line-height:1.4;background:linear-gradient(180deg,transparent,rgba(0,0,0,.78));color:#fff}
+figure.todo{display:none;cursor:default;border:2px dashed rgba(246,201,69,.55);background:rgba(246,201,69,.06);align-items:center;justify-content:center;text-align:center;padding:16px;color:var(--yellow);font-size:13px;line-height:1.5}
+html.edit figure.todo.missing{display:flex}
+figure.todo.loaded{display:block;border:0;padding:0;cursor:zoom-in}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pill{font-size:13px;padding:5px 12px;border-radius:99px;border:1px solid var(--line);color:#ddd8ea;text-decoration:none}
+a.pill:hover{border-color:var(--yellow);color:var(--yellow)}
+
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.q{border:1px solid var(--line);border-radius:18px;padding:24px;background:rgba(255,255,255,.03);display:flex;flex-direction:column}
+.q blockquote{margin:0 0 14px;font-family:var(--serif);font-size:19px;line-height:1.5}
+.q .ko-orig{font-size:14px;color:var(--muted);margin-bottom:14px}
+.q .meta{margin-top:auto;font-size:12.5px;color:var(--muted)}
+.q .meta a{color:var(--yellow);text-decoration:none}
+@media (max-width:900px){.quotes{grid-template-columns:1fr 1fr}}
+@media (max-width:620px){.quotes{grid-template-columns:1fr}}
+
+/* map list */
+.spots{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.spot{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--night2)}
+.spot .im{aspect-ratio:16/10;overflow:hidden;cursor:zoom-in}
+.spot .im img{width:100%;height:100%;object-fit:cover}
+.spot .tx{padding:14px 16px 16px}
+.spot .tx > b{display:block;font-size:16px}
+.spot .tx > span{font-size:14px;color:var(--muted);line-height:1.5;display:block;margin-top:4px}.spot .tx > span b{color:var(--ink)}
+.spot.noimg .im{display:none}
+@media (max-width:860px){.spots{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.spots{grid-template-columns:1fr}}
+
+/* campaign (light) */
+.campaign{background:var(--cream);color:var(--cream-ink)}
+.campaign .eyebrow{color:#c2453f}
+.campaign .sub{color:#6b6276}
+.camp-grid{display:grid;grid-template-columns:6fr 5fr;gap:44px;align-items:start}
+.status{display:inline-flex;gap:10px;align-items:center;background:#fff;border:1px solid #eadfcd;border-radius:14px;padding:10px 16px;font-weight:600;font-size:15px;margin:4px 0 22px}
+.status .s{background:#c2453f;color:#fff;border-radius:8px;padding:2px 10px;font-size:13px}
+.letters{display:grid;gap:12px;margin:22px 0}
+.letter{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #eee2cf;border-radius:16px;padding:16px 18px}
+.letter .no{font-family:var(--hand);font-size:30px;line-height:1;color:#c2453f;min-width:24px}
+.letter b{display:block}.how b{display:block}
+.letter span{font-size:14.5px;color:#6b6276}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:8px}
+.how div{background:#fff;border:1px solid #eee2cf;border-radius:14px;padding:14px;font-size:14px;line-height:1.5}
+.how div b{display:block;font-size:15px;margin-bottom:4px}
+.shots{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.shots figure{background:#fff;border:1px solid #eadfcd;aspect-ratio:auto}
+.shots figure img{height:auto;object-fit:contain}
+.campaign .btn{border-color:#d9cdb8;background:#fff;color:var(--cream-ink)}
+.campaign .btn.primary{background:#c2453f;border-color:#c2453f;color:#fff}
+.note{font-size:13px;color:#857b8f;margin-top:16px}
+.with{margin-top:26px;padding:18px 20px;border-radius:16px;background:#fff;border:1px solid #eee2cf;font-size:15px}
+.with ul{margin:8px 0 0;padding-left:18px}
+@media (max-width:900px){.camp-grid{grid-template-columns:1fr}.how{grid-template-columns:1fr}}
+
+/* ask */
+.ask{background:linear-gradient(180deg,#11152b,var(--night))}
+.ask-list{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.ask-list > div{border:1px solid rgba(246,201,69,.3);border-radius:18px;padding:22px;background:rgba(246,201,69,.05)}
+.ask-list .i{font-family:var(--hand);font-size:34px;color:var(--yellow);line-height:1}
+@media (max-width:860px){.ask-list{grid-template-columns:1fr}}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:26px}
+.contact-grid a,.contact-grid div{display:block;text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.03)}
+.contact-grid small{display:block;color:var(--muted);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+.contact-grid strong{font-weight:600;font-size:15.5px;word-break:break-all}
+.contact-grid a:hover{border-color:var(--yellow)}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.contact-grid{grid-template-columns:1fr}}
+footer{padding:40px 0 60px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
+.sign{font-family:var(--hand);font-size:34px;color:var(--yellow);margin-top:24px}
+
+/* lightbox */
+#lb{position:fixed;inset:0;background:rgba(5,6,14,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:24px;cursor:zoom-out}
+#lb.on{display:flex}
+#lb img{max-height:92vh;max-width:92vw;border-radius:10px}
+#lb p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#ddd;font-size:14px;margin:0;padding:0 20px}
+</style>
+</head>
+<body>
+
+<nav class="top">
+  <div class="wrap">
+    <a class="brand" href="#top">Jang Seoyeong · <b>#21</b></a>
+    <div class="links">
+      <a href="#about"><span class="en">About</span><span class="ko">소개</span></a>
+      <a href="#why"><span class="en">Why Coldplay</span><span class="ko">왜 Coldplay</span></a>
+      <a href="#journey"><span class="en">The journey</span><span class="ko">여정</span></a>
+      <a href="#london"><span class="en">London</span><span class="ko">런던</span></a>
+      <a href="#campaign"><span class="en">Campaign</span><span class="ko">캠페인</span></a>
+      <a href="#contact"><span class="en">Contact</span><span class="ko">연락처</span></a>
+    </div>
+    <div class="lang"><button data-l="en">EN</button><button data-l="ko">한국어</button></div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="bg"></div>
+  <div class="wrap">
+    <span class="chip"><span class="dot"></span>
+      <span class="en">Bucket List #21 · in progress · London, December 2026</span>
+      <span class="ko">Bucket List #21 · 도전 중 · 2026년 12월, 런던</span>
+    </span>
+    <h1 class="en">Hi, I'm Seoyeong.<br>I came to London to <em>believe in love</em>, out loud.</h1>
+    <h1 class="ko">안녕하세요, 장서영입니다.<br>사랑을 믿는다고 <em>말하러</em> 런던에 왔습니다.</h1>
+    <p class="lead en">I'm a culture designer and musician from Seoul. For 13 years I've run <b>' ' (Singlemarks)</b>, a salon space built on one idea: a world where everyone can live as themselves. My team wrote 100 bucket-list goals on our wall. Number 21 is <b>to meet Coldplay and run a "Believe in Love" campaign together.</b></p>
+    <p class="lead ko">서울에서 13년째 <b>' '(작은따옴표)</b>를 운영하며 '모두가 나답게 살아갈 수 있는 세상'을 위한 문화를 디자인하는 컬처 디자이너이자 뮤지션입니다. 우리 팀이 가게 벽에 적은 100개의 버킷리스트 중 21번은 <b>"Coldplay와 함께 Believe in Love 캠페인 하기"</b>입니다.</p>
+    <div class="btns">
+      <a class="btn primary" href="#journey"><span class="en">See the journey ↓</span><span class="ko">여정 보기 ↓</span></a>
+      <a class="btn" href="https://believe-in-love-letters.netlify.app/" target="_blank" rel="noopener">💌 Believe in Love Letters</a>
+      <a class="btn" href="#contact"><span class="en">Contact</span><span class="ko">연락처</span></a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="facts">
+    <div class="fact"><div class="n">13</div>
+      <p class="en">years running ' ' (Singlemarks), a salon café, dining bar and nightly live-music space in Sillim, Seoul. Since 2014.</p>
+      <p class="ko">년째 운영 중인 ' '(작은따옴표). 서울 신림의 살롱 카페 & 다이닝 바, 매일 밤 라이브 공연이 열리는 공간. 2014년부터.</p></div>
+    <div class="fact"><div class="n">100</div>
+      <p class="en">bucket-list goals my team wrote on our wall on 28 Feb 2026, to complete before our 13th anniversary.</p>
+      <p class="ko">개의 버킷리스트. 2026년 2월 28일 12주년에 동료들과 벽에 적었고, 13주년 전까지 이루는 것이 목표.</p></div>
+    <div class="fact"><div class="n">#21</div>
+      <p class="en">"Deliver a letter to Coldplay and team up on Believe in Love." In progress.</p>
+      <p class="ko">"Coldplay에게 편지 전하고 Believe in Love 캠페인 함께하기." 도전 중.</p></div>
+    <div class="fact"><div class="n">Dec 4</div>
+      <p class="en">Believe in Love Letters, an open letter campaign anyone can join, launches (2026).</p>
+      <p class="ko">누구나 참여할 수 있는 편지 캠페인 Believe in Love Letters 시작 (2026).</p></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap about">
+    <figure class="photo" data-cap="Covent Garden, London · Nov 2026"><img src="img/portrait.jpg" alt="Jang Seoyeong in Covent Garden"></figure>
+    <div>
+      <div class="eyebrow"><span class="en">About me</span><span class="ko">나는 누구인가</span></div>
+      <h2 class="en">Culture designer, musician, and a person who keeps a bucket list seriously.</h2>
+      <h2 class="ko">문화를 디자인하는 사람, 노래하는 사람, 그리고 버킷리스트를 진심으로 이루어가는 사람.</h2>
+      <p class="en">I believe the best life anyone can live is a life that feels like their own: one where, at the very end, you can look back and say <i>"that was a good trip."</i> Since 2014 I've built ' ' (Singlemarks) around that idea: a salon space for conversation and live music, plus products, education and communities that help people ask who they are and what they really want.</p>
+      <p class="ko">누가 어디서 어떤 삶을 살든, 한 사람이 살 수 있는 가장 좋은 삶은 '나답게 사는 삶'이라고 믿습니다. 언젠가 생의 끝에서 <i>"좋은 여행이었다"</i>라고 말할 수 있는 삶이요. 2014년부터 그 생각으로 ' '(작은따옴표)를 만들어 왔습니다. 대화와 라이브 음악이 있는 살롱 공간, 그리고 내가 누구인지, 진짜 원하는 삶이 무엇인지 묻게 하는 제품·교육·커뮤니티입니다.</p>
+      <ul class="creds">
+        <li><span class="y">2014–</span><span class="en">Founder & CEO, Culture Design Corporation ' ' (Singlemarks), Seoul</span><span class="ko">Culture Design Corporation ' '(작은따옴표) 창업 · 대표</span></li>
+        <li><span class="y">2026</span><span class="en">"100 Dreams on the Wall": 100 bucket-list goals with my team in one year (<a href="https://www.instagram.com/100dreamsonthewall/" target="_blank" rel="noopener">@100dreamsonthewall</a>)</span><span class="ko">'100 Dreams on the Wall': 동료들과 1년 안에 버킷리스트 100개 이루기 (<a href="https://www.instagram.com/100dreamsonthewall/" target="_blank" rel="noopener">@100dreamsonthewall</a>)</span></li>
+        <li><span class="y">2023–</span><span class="en">Runs 100*100ket, a community where people achieve their bucket lists together</span><span class="ko">함께 버킷리스트를 이루는 커뮤니티 100*100ket(백백킷) 운영</span></li>
+        <li><span class="y">TEDx ×3</span><span class="en">Speaker in 2016, 2018 and 2019 (incl. TEDxUNIST), plus dozens of talks across Korea</span><span class="ko">2016 · 2018 · 2019 연사 (TEDxUNIST 등), 전국 강연 수십 회</span></li>
+        <li><span class="y">2015</span><span class="en">Seoul Innovation Award (grand prize). ARTRASH eco-art project, taken to the Kingston Korean Festival in London</span><span class="ko">서울 혁신상 대상. 친환경 예술 프로젝트 'ARTRASH'로 영국 런던 Kingston Korean Festival 진출</span></li>
+        <li><span class="y">TV</span><span class="en">MBC home-makeover show 구해줘! 홈즈, ep. 355 (2026), as "the man who writes 100 bucket lists", plus MBC, SBS, TV Chosun and OBS documentaries</span><span class="ko">MBC &lt;구해줘! 홈즈&gt; 355회(2026) '버킷리스트 100개 쓰는 남자', MBC·SBS·TV조선·OBS 다큐 등</span></li>
+        <li><span class="y">Music</span><span class="en">Singer-songwriter. Released my first song in 2019 and perform at our salon with my band "Bucket List"</span><span class="ko">싱어송라이터. 2019년 첫 곡 발표, 밴드 'Bucket List'로 우리 공간에서 공연</span></li>
+      </ul>
+      <div class="pills" style="margin-top:18px">
+        <a class="pill" href="https://singlemarks-hash.github.io/introduction/#person" target="_blank" rel="noopener"><span class="en">Full profile (Korean) ↗</span><span class="ko">상세 프로필 ↗</span></a>
+        <a class="pill" href="https://singlemarksbucket.com/" target="_blank" rel="noopener">singlemarksbucket.com ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="story" id="why">
+  <div class="wrap story-grid">
+    <div>
+      <div class="eyebrow"><span class="en">Why Coldplay</span><span class="ko">왜 Coldplay인가</span></div>
+      <h2 class="en">Two words on a screen, and a letter from a friend.</h2>
+      <h2 class="ko">전광판의 두 단어, 그리고 친구의 마지막 편지.</h2>
+      <p class="en">In April 2025 I went to Coldplay's <i>Music of the Spheres</i> show in Goyang, Korea, with my teammates. At the end of the night, the screen read <b>BELIEVE IN LOVE</b>. My teammate's story from that night just says: "crying and laughing like crazy."</p>
+      <p class="ko">2025년 4월, 동료들과 함께 고양종합운동장에서 열린 Coldplay <i>Music of the Spheres</i> 내한 공연에 갔습니다. 공연 마지막, 전광판에 <b>BELIEVE IN LOVE</b>가 떠 있었습니다. 그날 동료가 올린 스토리엔 "울다 웃다 난리남"이라고 적혀 있어요.</p>
+      <p class="en">In June 2026 I suddenly lost one of my closest friends. Weeks later, tidying my home, I found the last letter they had given me. It said I had helped them live more like themselves, and that they loved watching me chase my bucket list. I decided then: believe in love, <i>nevertheless</i>. Love while you can. Say it while you can.</p>
+      <p class="ko">2026년 6월, 제 삶에서 가장 소중한 친구 중 한 명이 갑작스럽게 세상을 떠났습니다. 혼란스럽던 어느 날 집을 정리하다 친구가 남긴 마지막 편지를 다시 읽었습니다. 저 덕분에 더 나답게 살 수 있었고, 제가 버킷리스트를 이루어가는 모습을 보는 게 좋았다는 이야기였어요. 그때 다짐했습니다. <i>그럼에도 불구하고</i> 사랑을 믿자. 사랑할 수 있을 때 사랑하고, 전할 수 있을 때 전하자.</p>
+      <p class="big en">"Coldplay, that letter is for you. Whenever my life was most confusing, your music helped me believe in love again."</p>
+      <p class="big ko">"Coldplay, 그 편지는 여러분에게 썼어요. 제 삶이 가장 혼란스러웠던 순간마다 여러분의 음악을 들으며 다시 사랑을 믿을 수 있었어요."</p>
+      <p class="src"><span class="en">From my opening letter on the campaign page.</span><span class="ko">캠페인 페이지의 첫 편지 중에서.</span> <a href="https://believe-in-love-letters.netlify.app/" target="_blank" rel="noopener">believe-in-love-letters.netlify.app</a></p>
+    </div>
+    <div>
+      <figure class="screen land" data-cap="'Believe in love' on the screen, Coldplay in Korea, April 2025 (scene from my YouTube video)"><img src="img/believe_screen.jpg" alt="Believe in love on the concert screen"></figure>
+      <div class="gal g2" style="margin-top:10px">
+        <figure class="tall" data-cap="Coldplay in Goyang, April 2025 (reel by @singlemarks_world)"><img src="img/concert_2025.jpg" alt=""></figure>
+        <figure class="tall" data-cap="'Crying and laughing like crazy' · story by teammate @_yomme, April 2025"><img src="img/concert_cry.jpg" alt=""></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNEY -->
+<section id="journey">
+  <div class="wrap">
+    <div class="eyebrow"><span class="en">The journey so far</span><span class="ko">지금까지의 여정</span></div>
+    <h2 class="en">Bucket List #21, step by step.</h2>
+    <h2 class="ko">Bucket List #21, 한 걸음씩.</h2>
+    <p class="sub en">Everything below is documented on my Instagram and YouTube. Click any image to enlarge.</p>
+    <p class="sub ko">아래 내용은 모두 제 인스타그램과 유튜브에 기록되어 있습니다. 사진을 누르면 크게 볼 수 있어요.</p>
+
+    <div class="tl">
+
+      <div class="step">
+        <div class="when">Apr 2025 <span class="where">· Goyang, Korea</span></div>
+        <h3 class="en">Coldplay in Korea, with my whole team</h3>
+        <h3 class="ko">동료들과 다 함께 간 Coldplay 내한 공연</h3>
+        <p class="en">We went together and held up our own sign. In my Coldplay T-shirt, I wrote a note "hoping this reaches Coldplay…"</p>
+        <p class="ko">동료들과 다 함께 가서 피켓을 들었습니다. Coldplay 티셔츠를 입고 "콜드플레이에게 전해지기를…" 하며 글을 적었습니다.</p>
+        <div class="gal g3">
+          <figure class="sq todo" data-need="2025 concert · team holding our picket sign"><img data-src="img/picket_2025.jpg" alt=""><span class="en">📷 Add photo: img/picket_2025.jpg<br>(team with picket sign at the concert)</span><span class="ko">📷 사진 추가: img/picket_2025.jpg<br>(동료들과 피켓 든 사진)</span></figure>
+          <figure class="sq" data-cap="'Hoping this reaches Coldplay…' · story by @_yomme"><img src="img/concert_note.jpg" alt="" style="object-position:50% 40%"></figure>
+          <figure class="sq" data-cap="Goyang Stadium, April 2025"><img src="img/concert_2025.jpg" alt="" style="object-position:50% 30%"></figure>
+        </div>
+      </div>
+
+      <div class="step">
+        <div class="when">28 Feb 2026 <span class="where">· ' ' Singlemarks, Seoul</span></div>
+        <h3 class="en">100 dreams on the wall. #21: Coldplay.</h3>
+        <h3 class="ko">가게 벽에 적은 100개의 꿈. 21번은 Coldplay.</h3>
+        <p class="en">On our 12th anniversary, my teammates and I wrote 100 bucket-list goals on our wall. #1 was "throw an epic 12th-anniversary party". #100 is "make it safely to our 13th". #21 is Coldplay and Believe in Love. In March our space's account posted a hidden-camera reel of me singing Coldplay at my desk: "Our CEO really has a dream."</p>
+        <p class="ko">12주년에 동료들과 공간 한쪽 벽에 버킷리스트 100개를 적었습니다. 1번은 '끝내주는 12주년 파티 열기', 100번은 '무사히 13주년 파티 열기', 21번이 Coldplay와 Believe in Love입니다. 3월엔 공간 계정에 제가 책상에서 Coldplay를 부르는 몰카 릴스가 올라왔어요. "우리 대표님은 진짜 꿈이 있는 거 같아요."</p>
+        <div class="gal g3">
+          <figure class="sq" data-cap="Our bucket-list wall (Aug 2026 reel)"><img src="img/wall.jpg" alt=""></figure>
+          <figure class="sq" data-cap="'CEO Jang is dreaming of Coldplay' · @singlemarks_world, Mar 2026"><img src="img/office_sing.jpg" alt="" style="object-position:50% 40%"></figure>
+          <figure class="sq" data-cap="Planning 'Believe in Love' on paper"><img src="img/mindmap.jpg" alt=""></figure>
+        </div>
+        <div class="pills"><a class="pill" href="https://www.instagram.com/p/DcCU6AqT2pM/" target="_blank" rel="noopener">Instagram: 100 bucket lists ↗</a><a class="pill" href="https://www.instagram.com/p/DV03gMdkuNV/" target="_blank" rel="noopener">Instagram: "Our CEO really has a dream" ↗</a></div>
+      </div>
+
+      <div class="step">
+        <div class="when">May 2026 <span class="where">· Rome & Florence, Italy</span></div>
+        <h3 class="en">"Meet Coldplay" on my guitar case, across Italy</h3>
+        <h3 class="ko">기타 케이스에 'Meet Coldplay'를 적고 다닌 이탈리아</h3>
+        <p class="en">On a three-week trip I wrote <b>Bucket List 21 · Meet Coldplay</b> on my guitar case and carried it everywhere: through Rome, and busking at Piazzale Michelangelo in Florence. I said my dream out loud to everyone I met. The first episode of that story reached 6.7K likes on our team account.</p>
+        <p class="ko">3주간의 여행 동안 기타 케이스에 <b>Bucket List 21 · Meet Coldplay</b>를 적고 어디든 들고 다녔습니다. 로마 거리를 걷고, 피렌체 미켈란젤로 광장에서 버스킹을 하며 만나는 사람마다 꿈을 이야기했어요. 이 이야기의 ep.1은 팀 계정에서 좋아요 6,700개를 넘겼습니다.</p>
+        <div class="gal g4">
+          <figure class="tall" data-cap="Bucket List 21. Meet Coldplay · in Italy"><img src="img/italy_case.jpg" alt=""></figure>
+          <figure class="tall" data-cap="Busking at Piazzale Michelangelo, Florence"><img src="img/italy_firenze.jpg" alt=""></figure>
+          <figure class="tall" data-cap="Bucket list on my guitar case, busking across Europe"><img src="img/italy_europe.jpg" alt=""></figure>
+          <figure class="tall" data-cap="First busking earnings in Rome"><img src="img/italy_rome_earn.jpg" alt=""></figure>
+        </div>
+        <div class="pills"><a class="pill" href="https://www.instagram.com/p/DY63EvZIP9h/" target="_blank" rel="noopener">Italy ep.1 (@100dreamsonthewall) ↗</a><a class="pill" href="https://www.instagram.com/stories/highlights/18391031803163189/" target="_blank" rel="noopener">Highlight: 'Meet Coldplay' ↗</a></div>
+      </div>
+
+      <div class="step">
+        <div class="when">10 Jun & 10 Jul 2026 <span class="where">· ' ' Singlemarks, Seoul</span></div>
+        <h3 class="en">Two Coldplay nights at our space</h3>
+        <h3 class="ko">작은따옴표에서 연 두 번의 Coldplay 공연</h3>
+        <p class="en">To mark Coldplay's debut anniversary (10 July, the day <i>Parachutes</i> came out in 2000), my band "Bucket List" and musician friends played only Coldplay songs: on 10 June, one month before, and in two sets on 10 July itself, themed "Believe in Love". The Korean Coldplay fan account <b>@coldplay_kr</b> shared it, and its followers got a welcome drink on us.</p>
+        <p class="ko">Coldplay 데뷔일(7월 10일, 2000년 <i>Parachutes</i> 발매일)을 기념해 밴드 'Bucket List'와 동료 뮤지션들이 Coldplay 곡으로만 공연했습니다. 데뷔 한 달 전인 6/10에 한 번, 데뷔 당일 7/10에는 'Believe in Love'를 주제로 1·2부 공연을 열었고, Coldplay 한국 팬 계정 <b>@coldplay_kr</b>도 소식을 함께 나눠 주었어요(팔로워분들께 웰컴 드링크 이벤트).</p>
+        <div class="gal g3">
+          <figure class="tall" data-cap="10 Jun · one month before Coldplay's debut anniversary"><img src="img/debut_0610.jpg" alt=""></figure>
+          <figure class="tall" data-cap="10 Jul · Coldplay debut-anniversary fan concert"><img src="img/debut_0710.jpg" alt=""></figure>
+          <figure class="tall" data-cap="Shared by @coldplay_kr"><img src="img/debut_kr.jpg" alt=""></figure>
+        </div>
+        <div class="pills"><a class="pill" href="https://www.instagram.com/p/DaiO7r1zpUJ/" target="_blank" rel="noopener">Instagram: 7/10 fan concert ↗</a></div>
+      </div>
+
+      <div class="step">
+        <div class="when">Jul – Nov 2026</div>
+        <h3 class="en">Living with Coldplay, and starting #Believeinlove</h3>
+        <h3 class="ko">Coldplay와 함께한 일상, 그리고 #Believeinlove</h3>
+        <p class="en">I read Coldplay's biography cover to cover, writing in my diary as I went (the Ghost Stories chapter, home of "O", hit hardest). In November I began a personal essay series, <i>"If I died a year from now"</i>, about my friend's letter and believing in love, nevertheless.</p>
+        <p class="ko">Coldplay 전기를 완독하며 일기를 썼습니다('O'가 담긴 Ghost Stories 챕터가 가장 깊게 남았어요). 11월에는 친구의 편지와 '그럼에도 불구하고 사랑'에 대한 에세이 시리즈 <i>「내가 만약 1년 뒤에 죽는다면」</i>을 시작했습니다.</p>
+        <div class="gal g3">
+          <figure class="sq" data-cap="Reading the Coldplay biography · Sep 2026"><img src="img/biography.jpg" alt=""></figure>
+          <figure class="sq" data-cap="'If I died a year from now' · Episode 1, Nov 2026"><img src="img/essay.jpg" alt=""></figure>
+          <figure class="sq todo" data-need="Goods brought to London"><img data-src="img/goods_london.jpg" alt=""><span class="en">📷 Add photo: img/goods_london.jpg<br>(biography, T-shirt, moon glasses, ticket)</span><span class="ko">📷 사진 추가: img/goods_london.jpg<br>(전기 책, 티셔츠, 문글라스, 티켓)</span></figure>
+        </div>
+        <div class="pills"><a class="pill" href="https://www.instagram.com/p/Dc8zTn3PdiM/" target="_blank" rel="noopener">Instagram: biography diary ↗</a><a class="pill" href="https://www.instagram.com/p/DgDMDqvuiI0/" target="_blank" rel="noopener">Instagram: "If I died a year from now" ↗</a></div>
+      </div>
+
+      <div class="step" id="london">
+        <div class="when">Late Nov 2026 <span class="where">· London</span></div>
+        <h3 class="en">London, carrying everything Coldplay gave me</h3>
+        <h3 class="ko">Coldplay에게 받은 모든 것을 들고, 런던</h3>
+        <p class="en">I flew in with the guitar case, the Coldplay biography I'd finished, my Coldplay T-shirt, the moon glasses handed out at the Seoul show, and my ticket. As soon as I arrived I met <b>Hanijun (@hannyjunee)</b>, a Korean musician who had busked with Chris Martin on a London street two months earlier. Seeing that news gave me the courage to come. We busked across London together for seven days, and he's now part of the campaign.</p>
+        <p class="ko">기타 케이스, 완독한 Coldplay 전기, Coldplay 티셔츠, 내한 공연 때 나눠준 문글라스, 그리고 티켓을 들고 왔습니다. 도착하자마자 두 달 전 런던 거리에서 Chris Martin과 즉흥 버스킹을 했던 한국인 뮤지션 <b>한이준(@hannyjunee)</b>을 만났어요. 그 소식을 보고 용기를 내 런던에 오게 됐거든요. 7일간 함께 런던 곳곳에서 버스킹을 했고, 이준 님도 이 캠페인에 함께하고 있습니다.</p>
+        <div class="gal gwide">
+          <figure class="land" data-cap="On the way into London · 'Bucket List #21. Meet'"><img src="img/london_train.jpg" alt=""></figure>
+          <figure class="sq" data-cap="Telling Hanijun about Bucket List #21"><img src="img/london_hanijun.jpg" alt="" style="object-position:35% 50%"></figure>
+          <figure class="sq" data-cap="Coldplay T-shirt on, at the London Eye"><img src="img/luke_tee.jpg" alt="" style="object-position:70% 40%"></figure>
+        </div>
+
+        <div class="spots">
+          <div class="spot"><div class="im" data-cap="Covent Garden · the team, the guitar case, and a bucket-list goal achieved"><img src="img/covent_group.jpg" alt="" style="object-position:50% 55%"></div>
+            <div class="tx"><b>Covent Garden</b>
+              <span class="en">One of the places where Coldplay first went busking. I sang Coldplay songs here, and "Falling Slowly" to close the day. ✅ Achieved: busk Coldplay songs in Covent Garden.</span>
+              <span class="ko">Coldplay가 가장 처음 버스킹을 했던 곳 중 하나. Coldplay 곡들과 하루의 엔딩곡 Falling Slowly를 불렀습니다. ✅ 'Covent Garden에서 Coldplay 곡으로 버스킹하기' 달성.</span></div></div>
+          <div class="spot"><div class="im" data-cap="A crowd in Covent Garden"><img src="img/covent_crowd.jpg" alt=""></div>
+            <div class="tx"><b>Covent Garden · crowd</b>
+              <span class="en">Busking with Hanijun to a full square.</span>
+              <span class="ko">이준 님과 함께, 광장을 가득 채운 사람들 앞에서.</span></div></div>
+          <div class="spot"><div class="im" data-cap="'Believe Love' · our cardboard sign"><img src="img/believe_sign.jpg" alt=""></div>
+            <div class="tx"><b><span class="en">The sign</span><span class="ko">우리의 사인</span></b>
+              <span class="en">"Believe in Love", hand-written on cardboard, in front of every busk.</span>
+              <span class="ko">매 버스킹마다 앞에 놓아둔 손글씨 'Believe in Love'.</span></div></div>
+          <div class="spot"><div class="im" data-cap="London Eye with Luke Silva, Big Ben at sunset"><img src="img/luke.jpg" alt=""></div>
+            <div class="tx"><b>London Eye · Big Ben</b>
+              <span class="en">Met busker <b>Luke Silva</b> by chance and joined his set: Coldplay's "Yellow", Big Ben behind us at sunset.</span>
+              <span class="ko">우연히 만난 버스커 <b>Luke Silva</b>와 즉흥 듀엣. 노을 지는 빅벤을 배경으로 Coldplay 'Yellow'.</span></div></div>
+          <div class="spot"><div class="im" data-cap="Covent Garden with my friend Edie (@ediepatey)"><img src="img/covent_edie.jpg" alt=""></div>
+            <div class="tx"><b>Covent Garden · Edie</b>
+              <span class="en">Busked with Edie, a British friend I first met at our space in Seoul two years ago.</span>
+              <span class="ko">2년 전 우리 공간에서 처음 만난 영국인 친구 Edie와의 첫 런던 버스킹.</span></div></div>
+          <div class="spot"><div class="im" data-cap="'Imagine' with Telliodora on the South Bank"><img src="img/imagine.jpg" alt=""></div>
+            <div class="tx"><b>South Bank · Thames</b>
+              <span class="en">Met singer <b>Telliodora</b> (The Voice Russia) on the street and sang John Lennon's "Imagine" together.</span>
+              <span class="ko">거리에서 만난 가수 <b>Telliodora</b>(러시아 더 보이스 출연)와 존 레논 'Imagine'을 즉흥으로.</span></div></div>
+          <div class="spot noimg" data-img="img/piccadilly.jpg"><div class="im" data-cap="Piccadilly Circus"><img data-src="img/piccadilly.jpg" alt=""></div>
+            <div class="tx"><b>Piccadilly Circus</b>
+              <span class="en">Busking stop on the London tour.</span>
+              <span class="ko">런던 버스킹 투어 중 한 곳.</span></div></div>
+          <div class="spot noimg" data-img="img/dublin_castle.jpg"><div class="im" data-cap="The Dublin Castle, Camden"><img data-src="img/dublin_castle.jpg" alt=""></div>
+            <div class="tx"><b>The Dublin Castle, Camden</b>
+              <span class="en">Visited the Camden pub that appears in Coldplay's early-days story.</span>
+              <span class="ko">Coldplay 초창기 이야기에 등장하는 캠든의 펍 더블린 캐슬 방문.</span></div></div>
+          <div class="spot"><div class="im" data-cap="Covent Garden · Falling Slowly"><img src="img/covent_falling.jpg" alt=""></div>
+            <div class="tx"><b>Covent Garden · Falling Slowly</b>
+              <span class="en">"Today's closing song": the song I sang on stage when I first formed a band at 21.</span>
+              <span class="ko">'오늘의 엔딩 곡'. 21살, 처음 밴드를 만들고 무대에서 처음 부른 노래.</span></div></div>
+        </div>
+        <div class="pills" style="margin-top:18px">
+          <a class="pill" href="https://www.youtube.com/watch?v=I68lm9KhrBo" target="_blank" rel="noopener">YouTube: I met someone who sang with Coldplay ↗</a>
+          <a class="pill" href="https://www.youtube.com/watch?v=hwLIEuW7Ds4" target="_blank" rel="noopener">YouTube: Luke Silva · "Yellow" ↗</a>
+          <a class="pill" href="https://www.youtube.com/watch?v=roxYRMn9YOc" target="_blank" rel="noopener">YouTube: with Edie ↗</a>
+          <a class="pill" href="https://www.youtube.com/watch?v=aEIwJsRGxL4" target="_blank" rel="noopener">YouTube: "Imagine" ↗</a>
+          <a class="pill" href="https://www.instagram.com/p/DgNQoWtu2ZA/" target="_blank" rel="noopener">Instagram: my letter to Coldplay ↗</a>
+        </div>
+      </div>
+
+      <div class="step now">
+        <div class="when">4 Dec 2026 <span class="where">· online, worldwide</span></div>
+        <h3 class="en">Believe in Love Letters goes live</h3>
+        <h3 class="ko">Believe in Love Letters 캠페인 시작</h3>
+        <p class="en">The letter I wrote to Coldplay becomes letter No. 1 of a campaign anyone in the world can join. <a href="#campaign" style="color:var(--yellow)">More below ↓</a></p>
+        <p class="ko">제가 Coldplay에게 쓴 편지가 전 세계 누구나 참여할 수 있는 캠페인의 첫 번째 편지가 됩니다. <a href="#campaign" style="color:var(--yellow)">아래에서 자세히 ↓</a></p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- QUOTES -->
+<section style="padding-top:20px">
+  <div class="wrap">
+    <div class="eyebrow"><span class="en">In my own words</span><span class="ko">내가 남긴 말들</span></div>
+    <h2 class="en">What I've written about Coldplay along the way.</h2>
+    <h2 class="ko">그동안 Coldplay에 대해 남긴 말들.</h2>
+    <div class="quotes">
+      <div class="q"><blockquote class="en">"My One Thing is to believe in love."</blockquote><blockquote class="ko">"나의 One Thing은 사랑을 믿는 것이다."</blockquote>
+        <div class="meta">25 Nov 2026 · <a href="https://www.instagram.com/p/DgLbYKszkFs/" target="_blank" rel="noopener">Instagram ↗</a></div></div>
+      <div class="q"><blockquote class="en">"I wanted to tell Coldplay what their music has meant to me. I came from Korea to London to deliver that one letter."</blockquote><blockquote class="ko">"콜드플레이 음악이 제게 어떤 힘이 되어주었는지 꼭 전하고 싶었습니다. 그 편지 한 통을 전하고 싶어 한국에서 런던에 왔어요."</blockquote>
+        <div class="meta">26 Nov 2026 · <a href="https://www.instagram.com/p/DgNQoWtu2ZA/" target="_blank" rel="noopener">Instagram ↗</a></div></div>
+      <div class="q"><blockquote class="en">"To see the light, you have to face the darkest dark."</blockquote><blockquote class="ko">"빛을 보기 위해서는 가장 어두운 어둠을 마주해야 한다."</blockquote>
+        <div class="ko-orig en">Diary, reading the Ghost Stories chapter of the Coldplay biography</div><div class="ko-orig ko">Coldplay 전기 Ghost Stories 챕터를 읽으며 쓴 일기</div>
+        <div class="meta">6 Sep 2026 · <a href="https://www.instagram.com/p/Dc8zTn3PdiM/" target="_blank" rel="noopener">Instagram ↗</a></div></div>
+      <div class="q"><blockquote class="en">"To our golden youth." 🟡</blockquote><blockquote class="ko">"우리의 황금빛 청춘을 위하여" 🟡</blockquote>
+        <div class="ko-orig">@coldplay #yellow</div>
+        <div class="meta">26 Jul 2026 · <a href="https://www.instagram.com/p/DbRJhGhzJLa/" target="_blank" rel="noopener">Instagram ↗</a></div></div>
+      <div class="q"><blockquote class="en">"My love, @coldplay."</blockquote><blockquote class="ko">"나의 사랑 @coldplay"</blockquote>
+        <div class="ko-orig en">On the "Meet Coldplay" story highlight</div><div class="ko-orig ko">'Meet Coldplay' 하이라이트 스토리</div>
+        <div class="meta">2026 · <a href="https://www.instagram.com/stories/highlights/18391031803163189/" target="_blank" rel="noopener">Highlight ↗</a></div></div>
+      <div class="q"><blockquote class="en">"At this rate, could I really meet Coldplay and tell them my love and my story? Nevertheless, to be continued…"</blockquote><blockquote class="ko">"이러다가 진짜 Coldplay를 만나 저의 사랑과 이야기를 전하게 될 수 있을까요? 그럼에도 불구하고 To be continued…"</blockquote>
+        <div class="meta">28 Nov 2026 · <a href="https://www.instagram.com/p/DgT9qixoAKl/" target="_blank" rel="noopener">Instagram ↗</a></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPAIGN -->
+<section class="campaign" id="campaign">
+  <div class="wrap camp-grid">
+    <div>
+      <div class="eyebrow">Believe in Love Letters · Fly on to you</div>
+      <h2 class="en">Write to the one who made you believe in love.</h2>
+      <h2 class="ko">그럼에도 불구하고 사랑을 믿게 해준 존재에게, 편지를.</h2>
+      <div class="status"><span class="s"><span class="en">Launching</span><span class="ko">시작 예정</span></span><span class="en">4 December 2026 · free, unlimited letters until 14 Dec</span><span class="ko">2026년 12월 4일 · 12월 14일까지 무제한 무료</span></div>
+      <p class="en">My friend left me a letter, and it helped me believe in love again. So I wrote one to Coldplay. Now I'd like that one letter to turn into many. Anyone can write a letter, and a little rainbow bird (inspired by Coldplay's "O (Fly On)") carries it across a live world map at real flying speed.</p>
+      <p class="ko">친구가 남긴 편지 덕분에 저는 다시 사랑을 믿을 수 있었고, 그래서 Coldplay에게 편지를 썼습니다. 이제 그 한 통이 더 많은 편지로 이어지길 바랍니다. 누구나 편지를 쓰면, Coldplay의 'O (Fly On)'에서 영감을 받은 무지개 새가 실제 비행 속도로 세계 지도를 건너 편지를 전합니다.</p>
+      <div class="letters">
+        <div class="letter"><div class="no">1</div><div><b class="en">To yourself</b><b class="ko">나 자신에게</b><span class="en">who kept believing in love, nevertheless</span><span class="ko">그럼에도 불구하고 사랑을 믿으며 살아온 나에게</span></div></div>
+        <div class="letter"><div class="no">2</div><div><b class="en">To someone precious</b><b class="ko">소중한 사람에게</b><span class="en">who helped you believe in love</span><span class="ko">사랑을 믿을 수 있게 해준 사람에게</span></div></div>
+        <div class="letter"><div class="no">3</div><div><b class="en">To Coldplay</b><b class="ko">Coldplay에게</b><span class="en">whose music helped you believe in love. These letters land in London.</span><span class="ko">음악으로 사랑을 믿게 해준 Coldplay에게. 편지는 런던에 도착합니다.</span></div></div>
+      </div>
+      <div class="how">
+        <div><b class="en">✍️ Write</b><b class="ko">✍️ 쓰기</b><span class="en">Choose letter paper and handwriting, public or private.</span><span class="ko">편지지와 손글씨를 고르고, 공개·비공개 선택.</span></div>
+        <div><b class="en">🕊 Fly</b><b class="ko">🕊 날기</b><span class="en">The bird flies 60–100 km/h, so distance takes real time.</span><span class="ko">새가 시속 60~100km로 날아, 거리만큼 실제 시간이 걸려요.</span></div>
+        <div><b class="en">🎄 Christmas</b><b class="ko">🎄 크리스마스</b><span class="en">Christmas letters arrive at 8 am on 25 Dec, local time.</span><span class="ko">크리스마스 편지는 12/25 아침 8시(받는 도시 시간) 도착.</span></div>
+      </div>
+      <div class="btns">
+        <a class="btn primary" href="https://believe-in-love-letters.netlify.app/" target="_blank" rel="noopener"><span class="en">Open the campaign page ↗</span><span class="ko">캠페인 페이지 열기 ↗</span></a>
+        <a class="btn" href="https://believe-in-love-letters.netlify.app/#write" target="_blank" rel="noopener"><span class="en">Write a letter</span><span class="ko">편지 쓰기</span></a>
+      </div>
+      <div class="with">
+        <b class="en">Who's in it so far</b><b class="ko">지금 함께하는 사람들</b>
+        <ul class="en">
+          <li>My team at ' ' (Singlemarks), Seoul</li>
+          <li>Hanijun (@hannyjunee), musician, London busking partner</li>
+          <li>In conversation with the admin of a Korean Coldplay fan account</li>
+          <li>Reaching out to the Korean community in the UK and London's artist community</li>
+        </ul>
+        <ul class="ko">
+          <li>서울 ' '(작은따옴표) 팀</li>
+          <li>한이준(@hannyjunee) · 뮤지션, 런던 버스킹 파트너</li>
+          <li>Coldplay 한국 팬 계정 운영자분과 대화 중</li>
+          <li>영국 한인 커뮤니티, 런던 아티스트 커뮤니티에 취지를 전하는 중</li>
+        </ul>
+      </div>
+      <p class="note en">A fan campaign by Culture Design Corporation ' ' (Singlemarks), Seoul, and Bucket List #21 of our team. Not an official Coldplay project. Idea inspired by Carrier Pidge.</p>
+      <p class="note ko">서울 Culture Design Corporation ' '(작은따옴표)가 주최하는 팬 캠페인이자 우리 팀 버킷리스트 21번입니다. Coldplay 공식 프로젝트가 아닙니다. Carrier Pidge에서 아이디어를 얻었습니다.</p>
+    </div>
+    <div class="shots">
+      <figure data-cap="Campaign home · letters flying in real time"><img src="img/camp_top.jpg" alt="Campaign page"></figure>
+      <figure data-cap="Writing a letter · including 'Write to Coldplay'"><img src="img/camp_write.jpg" alt="Letter writing page"></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ASK -->
+<section class="ask" id="ask">
+  <div class="wrap">
+    <div class="eyebrow"><span class="en">What I'm hoping for</span><span class="ko">제가 바라는 것</span></div>
+    <h2 class="en">Small things, asked with a full heart.</h2>
+    <h2 class="ko">작은 것들, 진심을 담아.</h2>
+    <div class="ask-list">
+      <div><div class="i">i.</div><p class="en">To hand my first letter to Coldplay in person, or, if that's not possible, to let them read it through the campaign page.</p><p class="ko">첫 번째 편지를 Coldplay에게 직접 전하는 것. 어렵다면 캠페인 페이지를 통해서라도 전하는 것.</p></div>
+      <div><div class="i">ii.</div><p class="en">Any small advice on how this story could reach Coldplay, Chris Martin, and their team.</p><p class="ko">이 이야기가 Coldplay와 Chris Martin, 그리고 팀에게 닿을 수 있는 방법에 대한 작은 조언.</p></div>
+      <div><div class="i">iii.</div><p class="en">A cup of tea while I'm in London. I'm here until around 7 December, and I'd gladly stay longer if something meaningful comes up.</p><p class="ko">런던에 있는 동안 따뜻한 차 한 잔. 12월 7일 무렵까지 머물 예정이고, 의미 있는 기회가 생긴다면 더 머물고 싶습니다.</p></div>
+    </div>
+    <p class="sub" style="margin-top:26px"><span class="en">No pressure at all. Thank you for reading this far.</span><span class="ko">어떤 부담도 드리고 싶지 않습니다. 여기까지 읽어주셔서 진심으로 감사합니다.</span></p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="padding-top:40px">
+  <div class="wrap">
+    <div class="eyebrow"><span class="en">Contact</span><span class="ko">연락처</span></div>
+    <h2>Jang Seoyeong <span style="color:var(--muted)">(장서영)</span></h2>
+    <div class="contact-grid">
+      <a href="mailto:wkdtjdud1603@gmail.com"><small>E-mail</small><strong>wkdtjdud1603@gmail.com</strong></a>
+      <a href="tel:+821033191160"><small class="en">Phone (Korean number)</small><small class="ko">휴대전화 (한국 번호)</small><strong>+82 10-3319-1160</strong></a>
+      <a href="https://believe-in-love-letters.netlify.app/" target="_blank" rel="noopener"><small>Campaign</small><strong>believe-in-love-letters.netlify.app</strong></a>
+      <a href="https://www.instagram.com/seoyeong37_singlemarks/" target="_blank" rel="noopener"><small class="en">Instagram (personal)</small><small class="ko">Instagram (개인)</small><strong>@seoyeong37_singlemarks</strong></a>
+      <a href="https://www.instagram.com/singlemarks_world/" target="_blank" rel="noopener"><small class="en">Instagram (our space)</small><small class="ko">Instagram (작은따옴표 공간)</small><strong>@singlemarks_world</strong></a>
+      <a href="https://www.youtube.com/@%EC%9E%A5%EC%84%9C%EC%98%81%EC%9D%80%EA%B7%B8%EB%9F%BC%EC%97%90%EB%8F%84" target="_blank" rel="noopener"><small>YouTube</small><strong>@장서영은그럼에도</strong></a>
+    </div>
+    <div class="sign en">With love and gratitude, from London. Seoyeong</div>
+    <div class="sign ko">런던에서 사랑과 감사의 마음을 담아, 장서영 드림</div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="rainbow-line" style="margin-bottom:18px;width:120px"></div>
+    <span class="en">Personal introduction page · last updated 3 Dec 2026. Believe in Love Letters is a fan campaign and is not affiliated with Coldplay. All photos and videos are from my own Instagram, YouTube, and my team's stories.</span>
+    <span class="ko">개인 소개 페이지 · 2026년 12월 3일 업데이트. Believe in Love Letters는 팬 캠페인이며 Coldplay와 공식적인 관계가 없습니다. 모든 사진과 영상은 제 인스타그램·유튜브와 동료들의 스토리에서 가져왔습니다.</span>
+  </div>
+</footer>
+
+<div id="lb"><img alt=""><p></p></div>
+
+<script>
+(function(){
+  var root=document.documentElement;
+  var q=new URLSearchParams(location.search);
+  var saved=null; try{saved=localStorage.getItem('bil-lang')}catch(e){}
+  function setLang(l){root.setAttribute('data-lang',l);root.lang=l;document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});try{localStorage.setItem('bil-lang',l)}catch(e){}}
+  setLang(q.get('lang')||saved||'en');
+  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){setLang(b.dataset.l)}});
+  if(q.has('edit')) root.classList.add('edit');
+
+  // optional photos: show only if the file exists
+  document.querySelectorAll('figure.todo img[data-src]').forEach(function(img){
+    var fig=img.closest('figure'); fig.classList.add('missing');
+    img.onload=function(){fig.classList.remove('missing');fig.classList.add('loaded');fig.querySelectorAll('span').forEach(function(s){s.remove()});fig.dataset.cap=fig.dataset.need||''};
+    img.src=img.dataset.src;
+  });
+  document.querySelectorAll('.spot.noimg img[data-src]').forEach(function(img){
+    var spot=img.closest('.spot');
+    img.onload=function(){spot.classList.remove('noimg')};
+    img.src=img.dataset.src;
+  });
+
+  // lightbox
+  var lb=document.getElementById('lb'), li=lb.querySelector('img'), lp=lb.querySelector('p');
+  document.addEventListener('click',function(e){
+    var f=e.target.closest('figure, .spot .im');
+    if(!f||f.classList.contains('missing')) return;
+    var im=f.querySelector('img'); if(!im||!im.currentSrc) return;
+    li.src=im.currentSrc; lp.textContent=f.dataset.cap||''; lb.classList.add('on');
+  });
+  lb.onclick=function(){lb.classList.remove('on')};
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
+})();
+</script>
+</body>
+</html>
