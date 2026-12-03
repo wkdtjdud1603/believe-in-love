@@ -182,6 +182,18 @@ a.pill:hover{border-color:var(--yellow);color:var(--yellow)}
 .contact-grid a:hover{border-color:var(--yellow)}
 @media (max-width:860px){.contact-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.contact-grid{grid-template-columns:1fr}}
+.langpick{display:inline-flex;align-items:center;gap:6px;margin:0 0 14px;padding:5px 6px 5px 14px;border-radius:99px;background:rgba(13,16,32,.72);backdrop-filter:blur(6px);border:1px solid var(--line);font-size:13px;color:var(--muted)}
+.langpick button{border:0;border-radius:99px;padding:6px 14px;font:600 13px var(--sans);background:transparent;color:var(--ink);cursor:pointer}
+.langpick button.on{background:var(--yellow);color:#1b1630}
+.feature{display:grid;grid-template-columns:3fr 2fr;gap:24px;align-items:center;margin-top:22px;padding:18px;border:1px solid rgba(246,201,69,.3);border-radius:20px;background:rgba(246,201,69,.05)}
+.feature h3{font-family:var(--serif);font-weight:400;font-size:26px;margin:0 0 10px}
+.feature p{margin:0;color:#e2dded}
+@media (max-width:760px){.feature{grid-template-columns:1fr}}
+.qr{display:inline-flex;gap:20px;align-items:center;margin-top:22px;padding:16px 22px 16px 16px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.03);text-decoration:none;max-width:520px}
+.qr img{width:150px;border-radius:12px;flex-shrink:0}
+.qr b{display:block;font-size:17px;margin-bottom:4px}
+.qr span span{color:var(--muted);font-size:14px}
+.qr:hover{border-color:var(--yellow)}
 footer{padding:40px 0 60px;color:var(--muted);font-size:13px;border-top:1px solid var(--line)}
 .sign{font-family:var(--hand);font-size:34px;color:var(--yellow);margin-top:24px}
 
@@ -213,6 +225,7 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:13px;border-top:1px soli
 <header class="hero" id="top">
   <div class="bg"></div>
   <div class="wrap">
+    <div class="langpick"><span class="en">Read in</span><span class="ko">언어 선택</span><button data-l="en">English</button><button data-l="ko">한국어</button></div><br>
     <span class="chip"><span class="dot"></span>
       <span class="en">Bucket List #21 · in progress · London, December 2026</span>
       <span class="ko">Bucket List #21 · 도전 중 · 2026년 12월, 런던</span>
@@ -374,7 +387,7 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:13px;border-top:1px soli
         <div class="gal g3">
           <figure class="sq" data-cap="Reading the Coldplay biography · Sep 2026"><img src="img/biography.jpg" alt=""></figure>
           <figure class="sq" data-cap="'If I died a year from now' · Episode 1, Nov 2026"><img src="img/essay.jpg" alt=""></figure>
-          <figure class="sq todo" data-need="Goods brought to London"><img data-src="img/goods_london.jpg" alt=""><span class="en">📷 Add photo: img/goods_london.jpg<br>(biography, T-shirt, moon glasses, ticket)</span><span class="ko">📷 사진 추가: img/goods_london.jpg<br>(전기 책, 티셔츠, 문글라스, 티켓)</span></figure>
+          <figure class="sq" data-cap="Life in Technicolor: A Celebration of Coldplay · the biography I finished"><img src="img/book_back.jpg" alt="" style="object-position:35% 50%"></figure>
         </div>
         <div class="pills"><a class="pill" href="https://www.instagram.com/p/Dc8zTn3PdiM/" target="_blank" rel="noopener">Instagram: biography diary ↗</a><a class="pill" href="https://www.instagram.com/p/DgDMDqvuiI0/" target="_blank" rel="noopener">Instagram: "If I died a year from now" ↗</a></div>
       </div>
@@ -390,9 +403,24 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:13px;border-top:1px soli
           <figure class="sq" data-cap="Telling Hanijun about Bucket List #21"><img src="img/london_hanijun.jpg" alt="" style="object-position:35% 50%"></figure>
           <figure class="sq" data-cap="Coldplay T-shirt on, at the London Eye"><img src="img/luke_tee.jpg" alt="" style="object-position:70% 40%"></figure>
         </div>
+        <div class="gal g3">
+          <figure class="land" data-cap="What I carried to London: the biography, Coldplay T-shirt, bucket hat and more"><img src="img/goods_london.jpg" alt=""></figure>
+          <figure class="land" data-cap="The Coldplay biography, read cover to cover, in London"><img src="img/book_london.jpg" alt="" style="object-position:40% 40%"></figure>
+          <figure class="land" data-cap="My YouTube thumbnail: Met Luke Silva in London"><img src="img/luke_thumb.jpg" alt=""></figure>
+        </div>
+
+        <div class="feature">
+          <figure class="land" data-cap="Walking London with 'Bucket List #21. Meet Coldplay' on my back, next to Hanijun"><img src="img/street_case.jpg" alt=""></figure>
+          <div>
+            <h3 class="en">Walking London with #21 on my back</h3>
+            <h3 class="ko">등에 #21을 메고 걷는 런던</h3>
+            <p class="en">Hanijun and I walked the city between busks, guitars on our backs. Mine reads <b>"Bucket List #21. Meet Coldplay"</b>. Travellers from all over the world, Londoners and Coldplay fans kept stopping us to ask about it, and every time it turned into a conversation. Shops we walked into would put Coldplay songs on for us.</p>
+            <p class="ko">버스킹 사이사이, 이준 님과 기타를 메고 런던 시내를 걸었습니다. 제 기타 케이스엔 <b>"Bucket List #21. Meet Coldplay"</b>. 세계 각국에서 온 여행자들, 런던 사람들, 콜드플레이 팬들이 그걸 보고 말을 걸어왔고, 그때마다 대화가 시작됐어요. 들어간 가게에서는 저희를 위해 Coldplay 노래를 틀어주기도 했습니다.</p>
+          </div>
+        </div>
 
         <div class="spots">
-          <div class="spot"><div class="im" data-cap="Covent Garden · the team, the guitar case, and a bucket-list goal achieved"><img src="img/covent_group.jpg" alt="" style="object-position:50% 55%"></div>
+          <div class="spot"><div class="im" data-cap="Covent Garden · the team, the guitar case, and a bucket-list goal achieved"><img src="img/covent_group.jpg" alt="" style="object-position:50% 62%"></div>
             <div class="tx"><b>Covent Garden</b>
               <span class="en">One of the places where Coldplay first went busking. I sang Coldplay songs here, and "Falling Slowly" to close the day. ✅ Achieved: busk Coldplay songs in Covent Garden.</span>
               <span class="ko">Coldplay가 가장 처음 버스킹을 했던 곳 중 하나. Coldplay 곡들과 하루의 엔딩곡 Falling Slowly를 불렀습니다. ✅ 'Covent Garden에서 Coldplay 곡으로 버스킹하기' 달성.</span></div></div>
@@ -416,14 +444,14 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:13px;border-top:1px soli
             <div class="tx"><b>South Bank · Thames</b>
               <span class="en">Met singer <b>Telliodora</b> (The Voice Russia) on the street and sang John Lennon's "Imagine" together.</span>
               <span class="ko">거리에서 만난 가수 <b>Telliodora</b>(러시아 더 보이스 출연)와 존 레논 'Imagine'을 즉흥으로.</span></div></div>
-          <div class="spot noimg" data-img="img/piccadilly.jpg"><div class="im" data-cap="Piccadilly Circus"><img data-src="img/piccadilly.jpg" alt=""></div>
+          <div class="spot"><div class="im" data-cap="Busking at Piccadilly Circus with Hanijun"><img src="img/piccadilly.jpg" alt=""></div>
             <div class="tx"><b>Piccadilly Circus</b>
-              <span class="en">Busking stop on the London tour.</span>
-              <span class="ko">런던 버스킹 투어 중 한 곳.</span></div></div>
-          <div class="spot noimg" data-img="img/dublin_castle.jpg"><div class="im" data-cap="The Dublin Castle, Camden"><img data-src="img/dublin_castle.jpg" alt=""></div>
+              <span class="en">Busking with Hanijun in the heart of the West End, the guitar case with #21 on it right beside us.</span>
+              <span class="ko">웨스트엔드 한가운데에서 이준 님과 함께한 버스킹. 바로 옆에는 #21이 적힌 기타 케이스.</span></div></div>
+          <div class="spot"><div class="im" data-cap="The Dublin Castle, Camden"><img src="img/dublin_castle.jpg" alt=""></div>
             <div class="tx"><b>The Dublin Castle, Camden</b>
-              <span class="en">Visited the Camden pub that appears in Coldplay's early-days story.</span>
-              <span class="ko">Coldplay 초창기 이야기에 등장하는 캠든의 펍 더블린 캐슬 방문.</span></div></div>
+              <span class="en">Visited the Camden venue that appears in Coldplay's early-days story, and caught a live set in the back room.</span>
+              <span class="ko">Coldplay 초창기 이야기에 등장하는 캠든의 더블린 캐슬을 찾아 라이브 공연을 봤습니다.</span></div></div>
           <div class="spot"><div class="im" data-cap="Covent Garden · Falling Slowly"><img src="img/covent_falling.jpg" alt=""></div>
             <div class="tx"><b>Covent Garden · Falling Slowly</b>
               <span class="en">"Today's closing song": the song I sang on stage when I first formed a band at 21.</span>
@@ -552,7 +580,12 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:13px;border-top:1px soli
       <a href="https://www.instagram.com/seoyeong37_singlemarks/" target="_blank" rel="noopener"><small class="en">Instagram (personal)</small><small class="ko">Instagram (개인)</small><strong>@seoyeong37_singlemarks</strong></a>
       <a href="https://www.instagram.com/singlemarks_world/" target="_blank" rel="noopener"><small class="en">Instagram (our space)</small><small class="ko">Instagram (작은따옴표 공간)</small><strong>@singlemarks_world</strong></a>
       <a href="https://www.youtube.com/@%EC%9E%A5%EC%84%9C%EC%98%81%EC%9D%80%EA%B7%B8%EB%9F%BC%EC%97%90%EB%8F%84" target="_blank" rel="noopener"><small>YouTube</small><strong>@장서영은그럼에도</strong></a>
+      <a href="https://linktr.ee/jangseoyeong" target="_blank" rel="noopener"><small class="en">All links</small><small class="ko">모든 링크</small><strong>linktr.ee/jangseoyeong</strong></a>
     </div>
+    <a class="qr" href="https://linktr.ee/jangseoyeong" target="_blank" rel="noopener">
+      <img src="img/qr_linktree.jpg" alt="QR code to linktr.ee/jangseoyeong">
+      <span><b class="en">Scan for everything in one place</b><b class="ko">QR로 한 번에 보기</b><span class="en">Campaign, YouTube, Instagram and more on my Linktree.</span><span class="ko">캠페인, 유튜브, 인스타그램 등 링크트리로 연결돼요.</span></span>
+    </a>
     <div class="sign en">With love and gratitude, from London. Seoyeong</div>
     <div class="sign ko">런던에서 사랑과 감사의 마음을 담아, 장서영 드림</div>
   </div>
@@ -573,9 +606,10 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:13px;border-top:1px soli
   var root=document.documentElement;
   var q=new URLSearchParams(location.search);
   var saved=null; try{saved=localStorage.getItem('bil-lang')}catch(e){}
-  function setLang(l){root.setAttribute('data-lang',l);root.lang=l;document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});try{localStorage.setItem('bil-lang',l)}catch(e){}}
-  setLang(q.get('lang')||saved||'en');
-  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){setLang(b.dataset.l)}});
+  function setLang(l){root.setAttribute('data-lang',l);root.lang=l;document.querySelectorAll('.lang button, .langpick button').forEach(function(b){b.classList.toggle('on',b.dataset.l===l)});try{localStorage.setItem('bil-lang',l)}catch(e){}}
+  var auto=((navigator.language||'')+'').toLowerCase().indexOf('ko')===0?'ko':'en';
+  setLang(q.get('lang')||saved||auto);
+  document.querySelectorAll('.lang button, .langpick button').forEach(function(b){b.onclick=function(){setLang(b.dataset.l)}});
   if(q.has('edit')) root.classList.add('edit');
 
   // optional photos: show only if the file exists
