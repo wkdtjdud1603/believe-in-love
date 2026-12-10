@@ -200,72 +200,81 @@ footer{padding:40px 0 60px;color:var(--muted);font-size:13px;border-top:1px soli
 #lb.on{display:flex}
 #lb img{max-height:92vh;max-width:92vw;border-radius:10px}
 #lb p{position:absolute;bottom:18px;left:0;right:0;text-align:center;color:#ddd;font-size:14px;margin:0;padding:0 20px}
-/* Daylight palette: warm paper, London sunset, and a few concert-light accents. */
-:root{--night:#fffaf3;--night2:#fff;--ink:#30213e;--muted:#64586a;--yellow:#85405c;--cream:#fff1e4;--cream-ink:#30213e;--line:#e9dbe0;--gold:#ffdd7b;--card-shadow:0 14px 38px rgba(112,67,94,.08)}
-body{background:#fffaf3}
-::selection{background:#ffdda1;color:#36243b}
-:focus-visible{outline:3px solid #86476e;outline-offset:4px}
-section[id],.step[id]{scroll-margin-top:80px}
-nav.top{background:rgba(255,250,243,.93)}
-.lang button.on,.langpick button.on{background:var(--gold);color:#30213e}
-.hero{min-height:0;display:block;background:radial-gradient(ellipse at 94% 22%,#f4cbea 0,transparent 48%),radial-gradient(ellipse at 74% 86%,#ffe5ad 0,transparent 42%),linear-gradient(125deg,#fff9ef 22%,#fff0e9 64%,#eee3fa)}
-.hero .wrap.hero-grid{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);align-items:center;gap:clamp(28px,6vw,86px);max-width:1280px;padding:clamp(56px,8vw,108px) clamp(24px,4vw,56px) clamp(72px,9vw,122px)}
-.hero h1{font-size:clamp(44px,5vw,75px);line-height:1.04;letter-spacing:-.045em;margin:18px 0}
-.hero h1.ko{font-size:clamp(39px,4.1vw,62px);font-weight:700;line-height:1.17;letter-spacing:-.06em}
-.hero h1 em{color:#843766}
-.hero .lead{font-size:clamp(16px,1.5vw,19px);line-height:1.62;color:#514052;margin-bottom:0}
-.hero-actions{gap:9px;margin-top:24px}
-.chip{background:#fffdf8;color:#70364f;border-color:#dec0d3;border-radius:13px;font-size:12px;line-height:1.4}
-.chip .dot{flex:none;background:#b44977;box-shadow:none;animation:none}
-.langpick{background:#fffdfa;color:var(--muted);margin-bottom:16px}
-.btn{background:#fffefa;color:var(--ink);border-color:#e6ccd2}
-.btn.primary{background:var(--gold);border-color:#e8c65c;color:#30213e}
-.btn.music-cta{background:#f5e2f1;border-color:#dec0d3;color:#633350}
-.btn:hover,.btn:focus-visible{border-color:#a66484}
-.hero-art{position:relative;min-width:0;margin:28px 0 0;isolation:isolate;padding:10px 11px 10px 0}
-.hero-art:before{content:"";position:absolute;inset:-17px -12px 6% 18px;border-radius:32px;border:1px solid rgba(144,70,116,.34);transform:rotate(4deg);z-index:-1}
-.hero-art:after{content:"";position:absolute;inset:-12px 10px 28px -7px;border-radius:30px;background:linear-gradient(135deg,#ffce96,#efaed4 46%,#b7ddef 76%,#cde8cd);transform:rotate(-4deg);z-index:-2}
-.hero-photo{min-width:0;padding:8px;background:#fffefa;border:1px solid #edd7dd;border-radius:26px;box-shadow:0 24px 52px rgba(113,66,98,.2);transform:rotate(-1deg)}
-.hero-photo img{width:100%;aspect-ratio:5/4;object-fit:cover;object-position:50% 28%;border-radius:18px}
-.hero-photo span{display:block;color:#625065;font-size:12px;font-weight:600;padding:10px 7px 4px;line-height:1.4}
-.light-star{position:absolute;right:-8px;top:-34px;color:#8f4e7a;font:44px/1 var(--serif);z-index:2;pointer-events:none}
-.facts{gap:12px}
-.fact{box-shadow:var(--card-shadow)}
-.fact:nth-child(1){border-top:4px solid #ec9aab}.fact:nth-child(2){border-top:4px solid #edbd55}.fact:nth-child(3){border-top:4px solid #a5cbcb}.fact:nth-child(4){border-top:4px solid #bcabe4}
-.fact p,.step p,.feature p{color:#57485d}
-.creds li,.q,.contact-grid a,.contact-grid div,.qr{background:#fffdfb}
-.story{background:linear-gradient(145deg,#fff1e2,#fbecf5 64%,#f1ecfa)}
-.ask{background:linear-gradient(130deg,#fff1dc,#fceef3 65%,#f1ecfa)}
-.ask-list>div,.feature{border-color:#ead4d6;background:#fff9f2}
-.step a:not(.btn):not(.pill){color:#843766!important;text-underline-offset:3px}
-.step.now:before{background:#da81ad;box-shadow:0 0 0 6px #f7dce9}
-.step.now h3{color:#713452}
-.pill{background:#fffdf9;color:#63536a}
-.pill:hover{color:#773451}
-.spot,figure{background:#f3e8ef}
-.spot{background:#fffdfb;box-shadow:0 6px 18px rgba(112,67,94,.06)}
-.campaign{background:radial-gradient(ellipse at 94% 20%,#f8dcea 0,transparent 57%),linear-gradient(145deg,#fff3dd,#fff1eb 68%,#f2ebfb)}
-.campaign .btn.primary{background:#a63c56;border-color:#a63c56;color:#fff}
-.campaign .eyebrow,.campaign .letter .no{color:#983958}
-.campaign .status .s{background:#a63c56}
-.note{color:#67566b}
-footer{background:#fcf1f2}
+/* Believe in Love: concert-blue cover, warm reading pages, original campaign bird. */
+:root{--night:#f7f5f1;--night2:#fff;--ink:#263147;--muted:#626777;--yellow:#764499;--cream:#f8f5ef;--cream-ink:#263147;--line:#dedce2;--serif:Georgia,'Times New Roman',serif}
+body{background:var(--night);color:var(--ink)}
+::selection{background:#f9d884;color:#20304a}
+:focus-visible{outline:3px solid #f0b451;outline-offset:3px}
+section[id],.step[id]{scroll-margin-top:76px}
+nav.top{background:#15315a;color:#fff;border-color:#ffffff30}
+nav.top .brand b{color:#f9d983}
+nav.top .links a,.lang button{color:#e6ebf7}
+nav.top .links a:hover{color:#fff}
+.lang{border-color:#ffffff62}
+.lang button.on{background:#f9d983;color:#20304a}
+.langpick{background:#203b66;color:#e3eaf4;border-color:#ffffff45;margin-bottom:0}
+.langpick button{color:#fff}
+.langpick button.on{background:#f9d983;color:#20304a}
+.hero{min-height:0;display:block;background:#15315a;color:#fff}
+.hero .wrap.hero-grid{display:block;max-width:1080px;padding:clamp(45px,6vw,72px) 24px 0}
+.hero-copy{max-width:100%;padding-bottom:35px}
+.hero-topline{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap;margin:24px 0 5px}
+.hero .chip{background:transparent;color:#e2eaf5;border:0;padding:0;border-radius:0;font-size:12px;letter-spacing:.08em}
+.hero .chip .dot{width:6px;height:6px;background:#f4d886;box-shadow:none;animation:none}
+.hero h1.hero-title{font-family:Georgia,serif;white-space:nowrap;font-size:clamp(30px,7.05vw,102px);font-weight:700;line-height:1.08;letter-spacing:-.065em;margin:14px 0 23px;background:linear-gradient(90deg,#f3a6bd 0%,#ffdd90 22%,#a7dfa9 42%,#84cbed 63%,#c5a9f0 82%,#f4a7c8 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(112px,200px);align-items:center;gap:18px;max-width:880px}
+.hero .hero-hook{color:#fff;font-size:clamp(23px,3vw,34px);font-weight:700;line-height:1.38;letter-spacing:-.03em;margin:0 0 12px}
+.hero .lead{font-size:clamp(15px,1.55vw,18px);line-height:1.67;color:#e2eaf5;max-width:640px;margin:0}
+.hero .bird{width:min(100%,190px);height:auto;object-fit:contain;justify-self:center}
+.hero-actions{margin-top:28px;gap:10px}
+.hero .btn{background:transparent;color:#fff;border-color:#bdd2e4;border-radius:7px;padding:10px 16px;font-size:14px}
+.hero .btn.primary{background:#f9db85;color:#20304a;border-color:#f9db85}
+.hero .btn:hover{border-color:#f9db85}
+.hero .btn.music-cta{border-color:#94b1ce;color:#e1eaf5}
+.hero-art{margin:0 -24px;position:relative;padding:0}
+.hero-art:before,.hero-art:after,.light-star{display:none}
+.hero-photo{padding:0;border:0;border-radius:0;box-shadow:none;transform:none;background:#15315a}
+.hero-photo img{width:100%;height:clamp(200px,28vw,380px);aspect-ratio:auto;object-fit:cover;object-position:center 41%;border-radius:0}
+.hero-photo span{position:absolute;bottom:12px;right:14px;padding:5px 9px;background:#15315ae8;color:#fff;border-radius:4px;font-size:12px}
+.facts{margin-top:0;padding-top:18px}
+.fact{border:1px solid #e4e0e3;border-top:3px solid #dec0dd;border-radius:12px;background:#fff}
+.fact:nth-child(2){border-top-color:#e8c378}.fact:nth-child(3){border-top-color:#9bc9c1}.fact:nth-child(4){border-top-color:#9dc6ed}
+.fact .n{color:#543865}.fact p{color:#4e5663}
+.story{background:#1c385f;color:#fff}
+.story .eyebrow,.story .big{color:#f9db85}
+.story .screen{border-color:#ffffff35}
+.story p,.story .sub{color:#e1eaf5}
+.eyebrow{color:#624282}
+.tl:before{background:linear-gradient(180deg,#f3a6bd,#ffdd90,#a7dfa9,#84cbed,#c5a9f0)}
+.step:before{background:#f7f5f1;border-color:#a466ad}
+.step.now:before{background:#a466ad;box-shadow:0 0 0 6px #dbc8e4}
+.when{color:#643e80}.where{color:#646b78}
+.step p,.feature p{color:#444f5d}
+.step a:not(.btn):not(.pill){color:#624282;text-underline-offset:3px}
+.pill{background:#fff;color:#394c67;border-color:#d5d8e2}
+a.pill:hover,button.pill:hover{border-color:#764499;color:#764499}
+.creds li,.q,.spot,.contact-grid a,.contact-grid div,.qr{background:#fff;border-color:#e0dde4}
+.q .meta a{color:#654288}
+.feature,.ask-list>div{background:#fff;border-color:#e3dae5}
+.spot{background:#fff}
+.campaign{background:#f3eee8;color:#263147}
+.campaign .eyebrow{color:#764499}
+.campaign .status .s,.campaign .btn.primary{background:#5e3e78;border-color:#5e3e78;color:#fff}
+.campaign .letter .no{color:#6b4584}
+.ask{background:#eee9f0;color:#263147}
+.note{color:#606572}
+footer{background:#15315a;color:#e2eaf5;border-top:0}
+footer .rainbow-line{background:linear-gradient(90deg,#f3a6bd,#ffdd90,#a7dfa9,#84cbed,#c5a9f0)}
 button[data-viva-play]{cursor:pointer;font-family:var(--sans);line-height:inherit}
-button.pill[data-viva-play]:hover{border-color:var(--yellow);color:#773451}
-.music-icon{display:grid;place-items:center;width:19px;height:19px;flex:none}
-.music-icon svg{width:19px;height:19px;fill:currentColor}
-#viva-player{width:min(680px,calc(100% - 28px));max-width:none;max-height:calc(100% - 28px);border:1px solid #e2c7d9;border-radius:24px;padding:clamp(14px,3vw,25px);background:#fffaf5;color:var(--ink);box-shadow:0 24px 80px rgba(46,20,55,.32)}
-#viva-player::backdrop{background:rgba(42,22,45,.64);backdrop-filter:blur(4px)}
-.music-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
-.music-head h2{margin:0;font-size:clamp(21px,4vw,32px)}
-.music-close{flex:none;cursor:pointer;min-height:40px;padding:7px 13px;border:1px solid #e6ccd2;border-radius:99px;background:#fff;color:var(--ink);font:600 14px var(--sans)}
-.music-frame{min-height:200px;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#302139}
-.music-frame iframe{display:block;width:100%;height:100%;min-height:200px;border:0}
-.music-foot{margin:12px 0 0;font-size:14px}
-.music-foot a{color:#793e62;text-underline-offset:3px}
-@media(max-width:900px){.hero .wrap.hero-grid{gap:32px}.hero h1{font-size:clamp(39px,5.5vw,55px)}}
-@media(max-width:720px){.hero .wrap.hero-grid{grid-template-columns:1fr;gap:30px;padding-top:46px}.hero h1.ko{font-size:clamp(37px,8vw,57px)}.hero h1{font-size:clamp(41px,9vw,62px)}.hero-art{margin:8px 8px 0 12px}.hero-photo img{aspect-ratio:16/10}.light-star{font-size:33px;top:-23px;right:-9px} section{padding-block:64px}}
-@media(max-width:390px){.hero .wrap.hero-grid{padding-inline:17px}.hero .btn{font-size:14px;padding:9px 12px}.lang button{padding-inline:8px} nav.top .wrap{padding-inline:14px;gap:8px}.langpick button{padding-inline:10px}}
+.music-icon{display:grid;place-items:center;width:19px;height:19px;flex:none}.music-icon svg{width:19px;height:19px;fill:currentColor}
+#viva-player{width:min(680px,calc(100% - 28px));max-width:none;max-height:calc(100% - 28px);border:1px solid #d8cee4;border-radius:18px;padding:clamp(14px,3vw,25px);background:#faf8f4;color:#263147;box-shadow:0 24px 80px #10223b8f}
+#viva-player::backdrop{background:#0b1a35c2}
+.music-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}.music-head h2{margin:0;font-size:clamp(21px,4vw,32px)}
+.music-close{flex:none;cursor:pointer;min-height:40px;padding:7px 13px;border:1px solid #d8cee4;border-radius:99px;background:#fff;color:#263147;font:600 14px var(--sans)}
+.music-frame{min-height:200px;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#15315a}.music-frame iframe{display:block;width:100%;height:100%;min-height:200px;border:0}
+.music-foot{margin:12px 0 0;font-size:14px}.music-foot a{color:#624282}
+@media(max-width:720px){.hero .wrap.hero-grid{padding-top:38px}.hero h1.hero-title{font-size:clamp(27px,7vw,52px)}.hero-intro{grid-template-columns:minmax(0,1fr) minmax(78px,25%);gap:7px}.hero .hero-hook{font-size:clamp(18px,4.8vw,27px)}.hero .lead{font-size:14px}.hero-photo img{height:clamp(165px,32vw,240px)}.hero-copy{padding-bottom:25px}section{padding-block:64px}}
+@media(max-width:390px){.hero .wrap.hero-grid{padding-inline:17px}.hero-art{margin-inline:-17px}.hero h1.hero-title{font-size:clamp(23px,7vw,29px)}.hero .btn{font-size:13px;padding:9px 11px}.lang button{padding-inline:8px}nav.top .wrap{padding-inline:14px;gap:8px}.langpick button{padding-inline:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
 
 </style>
@@ -289,33 +298,29 @@ button.pill[data-viva-play]:hover{border-color:var(--yellow);color:#773451}
 
 <!-- HERO -->
 <header class="hero" id="top">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-    <div class="langpick"><span class="en">Read in</span><span class="ko">언어 선택</span><button data-l="en">English</button><button data-l="ko">한국어</button></div><br>
-    <span class="chip"><span class="dot"></span>
-      <span class="en">Bucket List #21 · in progress · London, December 2026</span>
-      <span class="ko">Bucket List #21 · 도전 중 · 2026년 12월, 런던</span>
-    </span>
-    <h1 class="en">Hi, I'm Seoyeong.<br>I came to London to <em>believe in love</em>, out loud.</h1>
-    <h1 class="ko">안녕하세요, 장서영입니다.<br>사랑을 믿는다고 <em>말하러</em> 런던에 왔습니다.</h1>
-    <p class="lead en">I'm a culture designer and musician from Seoul. For 13 years I've run <b>' ' (Singlemarks)</b>, a salon space built on one idea: a world where everyone can live as themselves. My team wrote 100 bucket-list goals on our wall. Number 21 is <b>to meet Coldplay and run a "Believe in Love" campaign together.</b></p>
-    <p class="lead ko">서울에서 13년째 <b>' '(작은따옴표)</b>를 운영하며 '모두가 나답게 살아갈 수 있는 세상'을 위한 문화를 디자인하는 컬처 디자이너이자 뮤지션입니다. 우리 팀이 가게 벽에 적은 100개의 버킷리스트 중 21번은 <b>"Coldplay와 함께 Believe in Love 캠페인 하기"</b>입니다.</p>
-    <div class="btns hero-actions">
-      <a class="btn primary" href="#journey"><span class="en">See the journey ↓</span><span class="ko">여정 보기 ↓</span></a>
-      <a class="btn" href="#london-reels"><span class="en">Latest: “Viva La Vida” ↓</span><span class="ko">최신 소식: ‘Viva La Vida’ ↓</span></a>
-      <a class="btn" href="https://believe-in-love-letters.pages.dev/" target="_blank" rel="noopener">💌 Believe in Love Letters</a>
-      <button class="btn music-cta" type="button" data-viva-play><span class="music-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 4.5a.8.8 0 0 0-1.2.7v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4z"/></svg></span><span class="en">Play “Viva La Vida”</span><span class="ko">‘Viva La Vida’ 듣기</span></button>
+ <div class="wrap hero-grid">
+  <div class="hero-copy">
+   <div class="langpick"><span class="en">Read in</span><span class="ko">언어 선택</span><button data-l="en">English</button><button data-l="ko">한국어</button></div>
+   <div class="hero-topline"><span class="chip"><span class="dot"></span><span class="en">Bucket List #21 · in progress · London</span><span class="ko">100개의 버킷리스트 중 21번째 · 도전 중</span></span></div>
+   <h1 class="hero-title">BELIEVE IN LOVE</h1>
+   <div class="hero-intro">
+    <div>
+     <p class="hero-hook en">I came from Seoul to London to deliver a letter to Coldplay.</p>
+     <p class="hero-hook ko">콜드플레이에게 편지를 전하러 서울에서 런던까지 왔습니다.</p>
+     <p class="lead en">I'm Jang Seoyeong, a culture designer and musician. Bucket List #21 is to deliver a letter to Coldplay and, one day, create a “Believe in Love” campaign together. It's still a work in progress.</p>
+     <p class="lead ko">저는 문화 공간을 운영하고 음악을 하는 장서영입니다. 버킷리스트 #21은 Coldplay에게 편지를 전하고, 언젠가 함께 ‘Believe in Love’ 캠페인을 하는 것. 아직 이루어가는 중이에요.</p>
     </div>
-    </div>
-    <div class="hero-art">
-      <span class="light-star" aria-hidden="true">✦</span>
-      <div class="hero-photo">
-        <img src="img/hero.jpg" alt="" fetchpriority="high">
-        <span class="en">South Bank, London · Singing by the Thames at sunset</span>
-        <span class="ko">런던 사우스뱅크 · 노을 지는 템스강 앞에서</span>
-      </div>
-    </div>
+    <img class="bird" src="img/rainbow_letter_bird.png" alt="" width="520" height="400">
+   </div>
+   <div class="btns hero-actions">
+    <a class="btn primary" href="#journey"><span class="en">Why did I come to London? ↓</span><span class="ko">왜 런던까지 왔을까? ↓</span></a>
+    <a class="btn" href="https://believe-in-love-letters.pages.dev/" target="_blank" rel="noopener"><span class="en">Write a letter ↗</span><span class="ko">나도 편지 쓰기 ↗</span></a>
+    <a class="btn" href="#london-reels"><span class="en">Latest: “Viva La Vida” ↓</span><span class="ko">최신 소식: ‘Viva La Vida’ ↓</span></a>
+    <a class="btn music-cta" href="https://www.youtube.com/watch?v=dvgZkm1xWPE" target="_blank" rel="noopener"><span class="music-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M8 4.5a.8.8 0 0 0-1.2.7v13.6a.8.8 0 0 0 1.2.7l11-6.8a.8.8 0 0 0 0-1.4z"/></svg></span><span class="en">Watch “Viva La Vida” on YouTube</span><span class="ko">‘Viva La Vida’ 공식 영상 보기</span></a>
+   </div>
   </div>
+  <div class="hero-art"><div class="hero-photo"><img src="img/hero.jpg" alt="" fetchpriority="high"><span class="en">South Bank, London · Singing by the Thames at sunset</span><span class="ko">런던 사우스뱅크 · 노을 지는 템스강 앞에서</span></div></div>
+ </div>
 </header>
 
 <div class="wrap">
@@ -574,7 +579,7 @@ button.pill[data-viva-play]:hover{border-color:var(--yellow);color:#773451}
         </div>
         <div class="pills">
           <a class="pill" href="https://www.instagram.com/seoyeong37_singlemarks/reel/Dgu0zMVirxp/" target="_blank" rel="noopener"><span class="en">Watch “Viva La Vida” on Instagram ↗</span><span class="ko">인스타그램에서 ‘Viva La Vida’ 보기 ↗</span></a>
-          <button class="pill" type="button" data-viva-play><span class="en">Play Coldplay’s official video</span><span class="ko">Coldplay 공식 영상 재생</span></button>
+          <a class="pill" href="https://www.youtube.com/watch?v=dvgZkm1xWPE" target="_blank" rel="noopener"><span class="en">Watch Coldplay’s official video</span><span class="ko">Coldplay 공식 영상 보기</span></a>
         </div>
         <div style="margin-top:20px">
           <p class="en"><b>Fans helped pass the story on.</b> The independent fan accounts <a href="https://www.instagram.com/coldplay_uk/" target="_blank" rel="noopener">@coldplay_uk (Coldplay United Kingdom)</a> and <a href="https://www.instagram.com/coldplay_kr/" target="_blank" rel="noopener">@coldplay_kr (Coldplay Korea)</a> helped share the Bucket List #21 story with their Coldplay fan communities across the UK and Korea, respectively. I thanked both accounts in my Instagram Stories.</p>
@@ -715,14 +720,7 @@ button.pill[data-viva-play]:hover{border-color:var(--yellow);color:#773451}
 </footer>
 
 <div id="lb"><img alt=""><p></p></div>
-<dialog id="viva-player" aria-labelledby="viva-player-title">
-  <div class="music-head">
-    <h2 id="viva-player-title">Coldplay · Viva La Vida</h2>
-    <form method="dialog"><button class="music-close" autofocus><span class="en">Close</span><span class="ko">닫기</span></button></form>
-  </div>
-  <div class="music-frame" id="viva-frame"></div>
-  <p class="music-foot"><a href="https://www.youtube.com/watch?v=dvgZkm1xWPE" target="_blank" rel="noopener"><span class="en">Open the official video on YouTube ↗</span><span class="ko">YouTube에서 공식 영상 열기 ↗</span></a></p>
-</dialog>
+
 
 <script>
 (function(){
@@ -746,31 +744,6 @@ button.pill[data-viva-play]:hover{border-color:var(--yellow);color:#773451}
     img.onload=function(){spot.classList.remove('noimg')};
     img.src=img.dataset.src;
   });
-
-  // Load the official YouTube player only when someone chooses to listen.
-  var viva=document.getElementById('viva-player'), vivaFrame=document.getElementById('viva-frame'), trigger=null;
-  if(viva && typeof viva.showModal==='function'){
-    document.querySelectorAll('[data-viva-play]').forEach(function(link){
-      link.setAttribute('aria-haspopup','dialog');
-      link.setAttribute('aria-controls','viva-player');
-      link.addEventListener('click',function(event){
-        if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey) return;
-        event.preventDefault();
-        if(viva.open) return;
-        trigger=link;viva.showModal();
-        var video=document.createElement('iframe');
-        video.title='Coldplay - Viva La Vida (Official Video)';
-        video.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
-        video.allowFullscreen=true;
-        video.referrerPolicy='strict-origin-when-cross-origin';
-        video.src='https://www.youtube-nocookie.com/embed/dvgZkm1xWPE?autoplay=1&playsinline=1&hl='+root.lang;
-        vivaFrame.replaceChildren(video);
-      });
-    });
-    viva.addEventListener('close',function(){vivaFrame.replaceChildren();if(trigger)trigger.focus({preventScroll:true});});
-  }
-
-  else{document.querySelectorAll('[data-viva-play]').forEach(function(b){b.addEventListener('click',function(){window.open('https://www.youtube.com/watch?v=dvgZkm1xWPE','_blank','noopener');});});}
 
   // lightbox
   var lb=document.getElementById('lb'), li=lb.querySelector('img'), lp=lb.querySelector('p');
