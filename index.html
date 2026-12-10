@@ -277,6 +277,54 @@ button[data-viva-play]{cursor:pointer;font-family:var(--sans);line-height:inheri
 @media(max-width:390px){.hero .wrap.hero-grid{padding-inline:17px}.hero-art{margin-inline:-17px}.hero h1.hero-title{font-size:clamp(23px,7vw,29px)}.hero .btn{font-size:13px;padding:9px 11px}.lang button{padding-inline:8px}nav.top .wrap{padding-inline:14px;gap:8px}.langpick button{padding-inline:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
 
+/* Unified concert-blue reading palette. The rainbow marks only navigation and milestones. */
+:root{--night:#15315a;--night2:#23456e;--ink:#f7f8fd;--muted:#d4dfed;--yellow:#f8dc8b;--cream:#1c3b65;--cream-ink:#f7f8fd;--line:rgba(222,233,249,.23);--serif:Georgia,'Times New Roman',serif}
+body{background:var(--night);color:var(--ink)}
+section{background:#15315a;color:var(--ink)}
+section.story{background:#1b3b65;color:var(--ink)}
+section.campaign{background:#1c3b65;color:var(--ink)}
+section.ask{background:#17365e;color:var(--ink)}
+section[id="journey"]{background:#143056}
+section[id="contact"]{background:#17365e}
+h2,.step h3,.feature h3{font-family:var(--serif),var(--sans);font-weight:400;letter-spacing:-.025em}
+h2{font-size:clamp(33px,4.3vw,49px);line-height:1.2}
+.hero .hero-hook,.hero .lead,.step p,.feature p,.story p,.story .sub,.sub,.spot .tx>span,.q blockquote,.with,.ask p{color:#f1f5fb}
+.story .big{color:#f9dd8b}
+.eyebrow,.campaign .eyebrow{display:table;background:linear-gradient(90deg,#f1a3b7,#f8dc8b 27%,#a6dcaf 52%,#8cccf0 75%,#d2b2f0);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+.hero h1.hero-title{font-family:var(--serif)}
+.facts{background:#15315a;padding-bottom:24px}
+.fact{background:#22436a;border:1px solid #ffffff35;border-top:3px solid #f0aac3;border-radius:12px}
+.fact:nth-child(2){border-top-color:#f5d989}.fact:nth-child(3){border-top-color:#9fdbb7}.fact:nth-child(4){border-top-color:#98cbed}
+.fact .n{color:#f8dc8b}.fact p{color:#edf2fa}
+.creds li,.q,.contact-grid a,.contact-grid div,.qr,.feature,.ask-list>div{background:#22436d;border-color:#ffffff33;color:#f7f8fd}
+.creds li span.y,.ask-list .i,.sign,.q .meta a{color:#f8dc8b}
+.creds li{line-height:1.6}
+.q .ko-orig,.q .meta{color:#d4dfed}
+.spot{background:#22436d;border-color:#ffffff35;color:#f7f8fd}
+.spot .tx>span{color:#e5edf8}.spot .tx>span b{color:#fff}
+.step:before{background:#17365e;border-color:#f2b5cf}
+.step.now:before{background:#f7d988;box-shadow:0 0 0 6px #f7d98833}
+.when{color:#f9db87}.where{color:#d2deee}
+.step p,.feature p{color:#f2f6fc}
+.step a:not(.btn):not(.pill){color:#f9dd95;text-underline-offset:3px}
+.step.now h3{display:table;background:linear-gradient(90deg,#f1a3b7,#f8dc8b 28%,#a5dcaf 55%,#8cccf0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pill{background:#22436d;color:#f3f5fc;border-color:#ffffff59}
+a.pill:hover,button.pill:hover{border-color:#f9dc8c;color:#f9dc8c}
+.contact-grid small,.qr span span{color:#d4dfed}
+.contact-grid a:hover,.qr:hover{border-color:#f9dc8c}
+.campaign .sub,.campaign .note,.note{color:#d8e2ee}
+.campaign .status,.campaign .letter,.campaign .how div,.campaign .with,.campaign .shots figure{background:#294a73;border-color:#ffffff3b;color:#f8f9fc}
+.campaign .status .s{background:#f7d889;color:#213650;border:0}
+.campaign .letter .no{color:#f9dc8c}
+.campaign .letter span,.campaign .how span{color:#e1eaf5}
+.campaign .btn{background:#294a73;color:#fff;border-color:#d8e6f8a6}
+.campaign .btn.primary{background:#f8dc8b;color:#233552;border-color:#f8dc8b}
+.campaign .btn:hover{border-color:#f8dc8b}
+.ask-list>div{border-color:#ffffff3d}
+footer{background:#10294c;color:#d9e5f2}
+/* Keep the same serif display language as the main title; text stays in a legible sans. */
+@media(max-width:720px){h2{font-size:clamp(31px,7vw,43px)}.campaign .status{flex-wrap:wrap}.campaign .shots{gap:8px}}
+
 </style>
 </head>
 <body>
