@@ -325,6 +325,22 @@ footer{background:#10294c;color:#d9e5f2}
 /* Keep the same serif display language as the main title; text stays in a legible sans. */
 @media(max-width:720px){h2{font-size:clamp(31px,7vw,43px)}.campaign .status{flex-wrap:wrap}.campaign .shots{gap:8px}}
 
+/* Rainbow focal headings; English retains the display serif, Korean uses the cover's sans-serif. */
+:root{--headline-rainbow:linear-gradient(90deg,#f5aac2 0%,#ffdc94 24%,#b4e4b4 45%,#94d4ee 66%,#d8b8f1 86%,#f7acc9 100%)}
+section h2,
+.step h3{color:#f7f8fd;background:var(--headline-rainbow);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+section h2{display:table;max-width:100%;font-family:var(--serif);font-weight:400;letter-spacing:-.025em}
+.step h3{display:table;max-width:100%;font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
+html[data-lang="ko"] section h2.ko,
+html[data-lang="ko"] .step h3.ko,
+html[data-lang="ko"] .feature h3.ko{font-family:var(--sans);font-weight:700;letter-spacing:-.045em;line-height:1.35}
+html[data-lang="ko"] section h2.ko{font-size:clamp(30px,3.9vw,46px)}
+html[data-lang="ko"] .step h3.ko{font-size:clamp(23px,2.6vw,30px)}
+html[data-lang="ko"] .feature h3.ko{font-size:clamp(22px,2.6vw,28px)}
+/* The latest entry already had a rainbow; use the same colours as the rest. */
+.step.now h3{background:var(--headline-rainbow)}
+@media(max-width:720px){html[data-lang="ko"] section h2.ko{font-size:clamp(29px,7vw,38px)}}
+
 </style>
 </head>
 <body>
